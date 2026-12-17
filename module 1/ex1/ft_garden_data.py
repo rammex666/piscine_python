@@ -6,12 +6,12 @@
 #    By: rkaspar <rkaspar@student.42mulhouse.fr>    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/17 09:36:55 by rkaspar           #+#    #+#              #
-#    Updated: 2026/12/17 09:42:14 by rkaspar          ###   ########.fr        #
+#    Updated: 2026/12/17 09:44:04 by rkaspar          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 class Plant:
-    def __init__(self, name : str, height : int, age : int):
+    def __init__(self, name : str, height : float, age : int):
         self.__name = name
         self.__height = height
         self.__age = age
